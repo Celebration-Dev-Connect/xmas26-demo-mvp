@@ -7,7 +7,7 @@ describe("starter app", () => {
   it("serves the hello page at / (the Launchpad health check)", async () => {
     const res = await request(createApp()).get("/");
     expect(res.status).toBe(200);
-    expect(res.text).toContain("Your app is live!");
+    expect(res.text).toContain("Your app is live! (redeployed)");
     expect(res.text).toContain(theme.eventName);
   });
 
