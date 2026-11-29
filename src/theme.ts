@@ -2,7 +2,7 @@
 
 export const theme = {
   eventName: "DevConnect Christmas Hackathon",
-  greeting: "⭐ Your app is live! (redeployed fast)",
+  greeting: "⭐ Your app is live!",
   tagline: "Follow the Star: this is your starting point. Make it yours.",
   nextSteps: [
     "Edit src/app.ts to change this page",
